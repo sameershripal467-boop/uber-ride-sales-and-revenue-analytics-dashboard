@@ -1,0 +1,29 @@
+UBER RIDE ANALYSIS — PAGE 1
+PAGE NAME: OVERVIEW
+
+NUMERICAL:
+• Total bookings: 150K
+• Total revenue: 52M
+• Total travel distance: 2.51M
+• Average distance: 24.64
+• Lost bookings: 57K
+• Monthly revenue is broadly around 4.1M–4.6M.
+• Payment revenue: UPI 23M, Cash 13M, Uber Wallet 6M, Credit Card 5M, Debit Card 4M.
+• Vehicle bookings: Auto 37K, Go Mini 30K, Go Sedan 27K, Bike 23K, Premier Sedan 18K, ebike 11K, Uber XL 4K.
+• Top pickup: Khandsa. Top drop: Ashram.
+
+BUSINESS INSIGHTS:
+The portfolio has 150K bookings and 52M revenue. Lost bookings are a major operational KPI. UPI is the largest displayed payment-revenue contributor. Auto has the highest displayed booking volume. Pickup/drop hotspots can support driver allocation and demand planning.
+
+SOLUTIONS:
+• Track booking-to-completion conversion.
+• Investigate lost bookings.
+• Position drivers around high-demand pickup areas.
+• Compare payment methods.
+• Monitor revenue per booking and revenue per distance.
+
+FUTURE ANALYTICS:
+Demand forecasting, peak-hour analysis, customer retention, driver supply-demand analysis, cancellation prediction and revenue forecasting.
+
+NOTE:
+Values are taken from the uploaded PDF and retain its displayed rounding.

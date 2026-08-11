@@ -1,0 +1,29 @@
+UBER RIDE ANALYSIS — PAGE 3
+PAGE NAME: CANCELLATION
+
+NUMERICAL:
+• Total bookings: 150K
+• Lost bookings: 57K
+• Completed: 93K
+• Cancelled by Driver: 27K
+• Cancelled by Customer: 11K
+• No Driver Found: 11K
+• Incomplete: 9K
+
+Rider cancellation reasons include AC not working, change of plans, driver asked to cancel, driver not moving toward pickup and wrong address.
+
+Driver cancellation reasons include customer-related issues, too many passengers, personal/car issues and customer coughing/sickness.
+
+BUSINESS INSIGHTS:
+Driver cancellations are visibly larger than customer cancellations. No-driver-found indicates a supply/availability problem. Cancellation reasons reveal operational and service-quality issues.
+
+SOLUTIONS:
+Improve driver allocation, pickup-address validation, vehicle-condition monitoring, and separate monitoring of driver cancellation, customer cancellation and no-driver-found.
+
+FUTURE ANALYTICS:
+Cancellation by vehicle, location, hour/day/month and driver; lost revenue; reason trends; predictive cancellation and supply-demand modelling.
+
+KEY FORMULAS:
+Cancellation Rate = Cancelled Bookings / Total Bookings × 100.
+Completion Rate = Completed Bookings / Total Bookings × 100.
+No-Driver Rate = No-Driver Bookings / Total Bookings × 100.

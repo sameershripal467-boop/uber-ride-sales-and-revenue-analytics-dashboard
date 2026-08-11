@@ -1,0 +1,33 @@
+UBER RIDE ANALYSIS — PAGE 2
+PAGE NAME: VEHICLE
+
+NUMERICAL:
+Vehicle revenue:
+• Auto 12.9M
+• Go Mini 10.3M
+• Go Sedan 9.4M
+• Bike 7.8M
+• Premier Sedan 6.3M
+• ebike 3.6M
+• Uber XL 1.5M
+
+Vehicle bookings:
+• Auto 37K
+• Go Mini 30K
+• Go Sedan 27K
+• Bike 23K
+• Premier Sedan 18K
+• ebike 11K
+• Uber XL 4K
+
+BUSINESS INSIGHTS:
+Auto leads the displayed vehicle bookings and revenue. Go Mini and Go Sedan are also major contributors. Uber XL has the lowest displayed booking and revenue values. Vehicle ratings can be compared with demand and revenue.
+
+SOLUTIONS:
+Maintain availability of high-volume vehicles, investigate low-volume vehicles, calculate revenue per booking, and monitor ratings and cancellations by vehicle.
+
+FUTURE ANALYTICS:
+Revenue per booking, average distance by vehicle, cancellation rate, rating analysis, hourly/monthly demand and vehicle profitability.
+
+IMPORTANT:
+Total revenue alone should not define the best vehicle. Booking count, average revenue, distance, ratings and cancellation rate should be evaluated together.

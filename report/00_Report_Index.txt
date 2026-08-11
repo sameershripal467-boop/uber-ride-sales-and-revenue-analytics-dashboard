@@ -1,0 +1,10 @@
+UBER DASHBOARD — PAGE-WISE REPORT INDEX
+
+01_Overview.txt — Page Name: Overview — overall KPIs, bookings, revenue, distance, payments and vehicle mix.
+02_Vehicle.txt — Page Name: Vehicle — vehicle bookings, revenue and rating analysis.
+03_Cancellation.txt — Page Name: Cancellation — cancellation status, reasons and operational solutions.
+04_Revenue.txt — Page Name: Revenue — payment revenue, booking-status revenue and revenue efficiency.
+05_Location.txt — Page Name: Location — pickup/drop hotspots, routes and geographic analytics.
+
+Every page report contains Numerical Analysis, Business Insights, Solutions and Future Analytics.
+All values are based on the uploaded Uber Dashboard PDF and retain its displayed rounding.
